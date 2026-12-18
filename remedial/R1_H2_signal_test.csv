@@ -1,0 +1,9 @@
+metric,test,comparison,stat,p,p_holm,mean_kaggle,mean_uci,mean_oulad
+bal_acc,"Kruskal-Wallis (trees, seed-level P1-P0 gaps, 15 per dataset)",all three,39.130435,0.0,,0.374587,0.028701,0.321482
+bal_acc,Mann-Whitney U,kaggle_v1 vs uci_697,225.0,3e-06,1e-05,,,
+bal_acc,Mann-Whitney U,kaggle_v1 vs oulad,225.0,3e-06,1e-05,,,
+bal_acc,Mann-Whitney U,uci_697 vs oulad,0.0,3e-06,1e-05,,,
+auc,"Kruskal-Wallis (trees, seed-level P1-P0 gaps, 15 per dataset)",all three,39.130435,0.0,,0.41365,0.020043,0.245496
+auc,Mann-Whitney U,kaggle_v1 vs uci_697,225.0,3e-06,1e-05,,,
+auc,Mann-Whitney U,kaggle_v1 vs oulad,225.0,3e-06,1e-05,,,
+auc,Mann-Whitney U,uci_697 vs oulad,0.0,3e-06,1e-05,,,

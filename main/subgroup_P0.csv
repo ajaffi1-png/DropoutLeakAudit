@@ -1,0 +1,67 @@
+dataset,model,subgroup,level,n,positive_rate,bal_acc,auc
+kaggle_v1,LR,Gender,Female,4886,0.1924,0.5141,0.5023
+kaggle_v1,LR,Gender,Male,4699,0.2009,0.4923,0.4839
+kaggle_v1,LR,Gender,Other,415,0.1759,0.4956,0.4535
+kaggle_v1,LR,Education_Level,High School,2923,0.1974,0.5141,0.5054
+kaggle_v1,LR,Education_Level,Postgraduate,2007,0.1923,0.4966,0.4885
+kaggle_v1,LR,Education_Level,Undergraduate,5070,0.1961,0.5027,0.4944
+kaggle_v1,LR,Course_Name,Cybersecurity,2026,0.1964,0.5197,0.507
+kaggle_v1,LR,Course_Name,Data Science,1984,0.1976,0.4946,0.4864
+kaggle_v1,LR,Course_Name,Machine Learning,2043,0.21,0.4885,0.4741
+kaggle_v1,LR,Course_Name,Python Basics,1994,0.1911,0.5102,0.4886
+kaggle_v1,LR,Course_Name,Web Development,1953,0.1828,0.4879,0.485
+kaggle_v1,RF,Gender,Female,4886,0.1924,0.5043,0.489
+kaggle_v1,RF,Gender,Male,4699,0.2009,0.4972,0.4842
+kaggle_v1,RF,Gender,Other,415,0.1759,0.4971,0.451
+kaggle_v1,RF,Education_Level,High School,2923,0.1974,0.5,0.4928
+kaggle_v1,RF,Education_Level,Postgraduate,2007,0.1923,0.5032,0.475
+kaggle_v1,RF,Education_Level,Undergraduate,5070,0.1961,0.5001,0.4861
+kaggle_v1,RF,Course_Name,Cybersecurity,2026,0.1964,0.4987,0.4776
+kaggle_v1,RF,Course_Name,Data Science,1984,0.1976,0.5033,0.4966
+kaggle_v1,RF,Course_Name,Machine Learning,2043,0.21,0.4993,0.4978
+kaggle_v1,RF,Course_Name,Python Basics,1994,0.1911,0.5004,0.4903
+kaggle_v1,RF,Course_Name,Web Development,1953,0.1828,0.5014,0.4588
+uci_697,LR,Gender,0,2381,0.3024,0.8875,0.9358
+uci_697,LR,Gender,1,1249,0.5612,0.8944,0.9556
+uci_697,LR,_age_band,21-25,646,0.4567,0.8895,0.9495
+uci_697,LR,_age_band,26-35,559,0.6726,0.9123,0.9655
+uci_697,LR,_age_band,<=20,2080,0.2606,0.8737,0.9214
+uci_697,LR,_age_band,>35,345,0.6029,0.9177,0.9682
+uci_697,RF,Gender,0,2381,0.3024,0.8808,0.941
+uci_697,RF,Gender,1,1249,0.5612,0.8975,0.9587
+uci_697,RF,_age_band,21-25,646,0.4567,0.8893,0.9605
+uci_697,RF,_age_band,26-35,559,0.6726,0.9153,0.9668
+uci_697,RF,_age_band,<=20,2080,0.2606,0.8631,0.925
+uci_697,RF,_age_band,>35,345,0.6029,0.9153,0.9727
+oulad,LR,gender,F,12365,0.1727,0.6453,0.6959
+oulad,LR,gender,M,15173,0.1959,0.6563,0.7061
+oulad,LR,age_band,0-35,19179,0.1889,0.651,0.7018
+oulad,LR,age_band,35-55,8166,0.1783,0.6564,0.7058
+oulad,LR,age_band,55<=,193,0.1606,0.6133,0.6087
+oulad,LR,imd_band,0-10%,2650,0.2155,0.6309,0.6854
+oulad,LR,imd_band,10-20,2824,0.1965,0.6406,0.6892
+oulad,LR,imd_band,20-30%,2984,0.2192,0.6345,0.6912
+oulad,LR,imd_band,30-40%,2999,0.1851,0.6568,0.6964
+oulad,LR,imd_band,40-50%,2715,0.1845,0.6474,0.7001
+oulad,LR,imd_band,50-60%,2690,0.1736,0.6604,0.6982
+oulad,LR,imd_band,60-70%,2511,0.1852,0.6817,0.7296
+oulad,LR,imd_band,70-80%,2517,0.1732,0.6501,0.7027
+oulad,LR,imd_band,80-90%,2380,0.1647,0.6349,0.7072
+oulad,LR,imd_band,90-100%,2240,0.1607,0.6491,0.7021
+oulad,LR,imd_band,?,1028,0.1488,0.6427,0.7003
+oulad,RF,gender,F,12365,0.1727,0.5601,0.6863
+oulad,RF,gender,M,15173,0.1959,0.5869,0.703
+oulad,RF,age_band,0-35,19179,0.1889,0.5781,0.6916
+oulad,RF,age_band,35-55,8166,0.1783,0.5694,0.7083
+oulad,RF,age_band,55<=,193,0.1606,0.6359,0.7281
+oulad,RF,imd_band,0-10%,2650,0.2155,0.5718,0.6601
+oulad,RF,imd_band,10-20,2824,0.1965,0.5798,0.6934
+oulad,RF,imd_band,20-30%,2984,0.2192,0.5724,0.6804
+oulad,RF,imd_band,30-40%,2999,0.1851,0.5631,0.6843
+oulad,RF,imd_band,40-50%,2715,0.1845,0.5684,0.681
+oulad,RF,imd_band,50-60%,2690,0.1736,0.587,0.7222
+oulad,RF,imd_band,60-70%,2511,0.1852,0.6101,0.7249
+oulad,RF,imd_band,70-80%,2517,0.1732,0.5845,0.7157
+oulad,RF,imd_band,80-90%,2380,0.1647,0.5661,0.6905
+oulad,RF,imd_band,90-100%,2240,0.1607,0.5554,0.6924
+oulad,RF,imd_band,?,1028,0.1488,0.5546,0.71

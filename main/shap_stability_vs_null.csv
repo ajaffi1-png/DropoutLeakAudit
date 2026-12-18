@@ -1,0 +1,7 @@
+dataset,protocol,top5,rank_stability_spearman,n_features_above_null95,n_features
+kaggle_v1,P0,num__Feedback_Score | num__Quiz_Attempts | num__Age | num__Assignment_Completion_Rate | num__Forum_Participation,0.8188,1,26
+kaggle_v1,P1,num__Feedback_Score | num__Quiz_Attempts | num__Age | num__Assignment_Completion_Rate | num__Forum_Participation,0.8522,4,26
+uci_697,P0,num__Curricular units 2nd sem (approved) | num__Curricular units 1st sem (approved) | cat__Tuition fees up to date_0 | num__Curricular units 2nd sem (grade) | num__Age at enrollment,0.9558,46,246
+uci_697,P1,num__Curricular units 2nd sem (approved) | num__Curricular units 1st sem (approved) | cat__Tuition fees up to date_0 | num__Curricular units 2nd sem (grade) | num__Curricular units 1st sem (enrolled),0.9697,44,246
+oulad,P0,num__studied_credits | num__mean_score_28 | num__mean_score_28_missing | num__active_days_28 | cat__code_module_CCC,0.9025,19,55
+oulad,P1,num__studied_credits | num__mean_score_28_missing | num__mean_score_28 | num__active_days_28 | num__num_of_prev_attempts,0.9009,45,55

@@ -1,0 +1,4 @@
+dataset,source,licence,file,sha256,doi
+kaggle_v1,Kaggle adilshamim8/personalized-learning-and-adaptive-education-dataset/versions/1,Other (specified in description) - confirm before redistribution,personalized_learning_dataset.csv,931a36cb0a65e406,
+uci_697,https://archive.ics.uci.edu/static/public/697/predict+students+dropout+and+academic+success.zip,CC BY 4.0,uci697_data.csv,3ef126de5cefff26,10.24432/C5MC89
+oulad,https://analyse.kmi.open.ac.uk/open_dataset/download,CC BY 4.0,oulad/*.csv,815fbc3e2de29f79,10.1038/sdata.2017.171

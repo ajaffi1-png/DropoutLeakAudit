@@ -1,0 +1,10 @@
+dataset,protocol,n_features,n_above_null95,expected_by_chance,p_at_least_observed_by_chance
+kaggle_v1,P0,26,1.0,1.3,0.7365
+kaggle_v1,P1,26,4.0,1.3,0.0387
+kaggle_v1,overlap,5,,,
+uci_697,P0,246,46.0,12.3,0.0
+uci_697,P1,246,44.0,12.3,0.0
+uci_697,overlap,4,,,
+oulad,P0,55,19.0,2.75,0.0
+oulad,P1,55,45.0,2.75,0.0
+oulad,overlap,4,,,

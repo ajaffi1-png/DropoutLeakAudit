@@ -1,0 +1,7 @@
+gate,value,criterion,pass,light
+"H1 null-set inflation (trees, P1-P0 bal. acc.)",0.368,>= 0.1,True,🟢
+Check 2 real-data inflation (max over UCI/OULAD trees),0.324,>= 0.02,True,🟢
+H3 trees gain more than LR (mean gap),0.242 vs 0.011,trees > LR,True,🟢
+Null set has no signal under P0 (AUC),see permutation_null.csv,< 0.55,True,🟢
+H4a leaky SHAP rank stability (null set),0.852,>= 0.7,True,🟢
+H4b features beating SHAP null under P0 (null set),1,0,False,🔴
